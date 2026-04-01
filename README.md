@@ -1,56 +1,50 @@
-# Phone Store Website
+# Online Sales Website
 
-## Overview
-This project is a web application for selling phones, featuring a modern design and user-friendly interface. It allows users to browse products, manage their accounts, and handle their shopping cart seamlessly.
+## Project Overview
+This project is a basic online sales website that allows users to browse products, manage their accounts, and handle their shopping cart. The website is built using HTML, CSS (Bootstrap), and JavaScript.
 
 ## Features
-- **Home Page**: Displays featured products and navigation to other sections.
-- **Contact Page**: Users can reach out via a contact form with validation.
-- **Login Page**: Users can log in with validation to ensure correct input.
-- **Register Page**: New users can create an account with validation for input fields.
-- **Profile Page**: Displays user information retrieved from localStorage.
-- **My Cart Page**: Shows items in the user's cart, total price, and options to checkout or continue shopping.
+- **Home Page**: Displays featured products and includes a navigation bar and footer.
+- **Contact Page**: Contains a contact form for user inquiries with form validation.
+- **Login Page**: Allows users to log in with username and password, including input validation.
+- **Register Page**: Enables new users to create an account with validation and localStorage management.
+- **Profile Page**: Displays and allows users to update their profile information.
+- **My Cart Page**: Shows items in the user's cart with options to update quantities or remove items.
 
 ## Technologies Used
-- **HTML5**: For structuring the web pages.
-- **CSS3**: For styling the application, with custom styles in `styles.css`.
-- **JavaScript**: For client-side functionality, including form validation and localStorage management.
-- **Bootstrap**: For responsive design and layout.
+- HTML
+- CSS (Bootstrap)
+- JavaScript
 
-## File Structure
+## Project Structure
 ```
-phone-store-website
+online-sales-website
 ├── index.html
 ├── contact.html
 ├── login.html
 ├── register.html
 ├── profile.html
 ├── cart.html
-├── css
-│   └── styles.css
-├── js
-│   ├── main.js
-│   ├── auth.js
-│   ├── validation.js
-│   ├── cart.js
-│   └── storage.js
-├── data
-│   └── products.json
-├── .github
-│   └── workflows
-│       └── deploy.yml
-├── .nojekyll
+├── assets
+│   ├── css
+│   │   └── main.css
+│   └── js
+│       └── main.js
+├── .gitignore
 └── README.md
 ```
 
 ## Setup Instructions
 1. Clone the repository to your local machine.
-2. Open the project in your preferred code editor.
-3. Open `index.html` in a web browser to view the application.
-4. Ensure you have a local server running if you want to test features that require JavaScript.
+2. Open the `index.html` file in your web browser to view the website.
+3. Ensure you have a local server running if you want to test JavaScript functionalities.
 
-## Contributing
-Contributions are welcome! Please fork the repository and submit a pull request with your changes. Ensure that your code adheres to the project's coding standards and includes appropriate tests.
+## Deployment
+To deploy the website using GitHub Pages:
+1. Push your code to a GitHub repository.
+2. Go to the repository settings.
+3. Scroll down to the GitHub Pages section and select the main branch as the source.
+4. Your website will be available at `https://<username>.github.io/<repository-name>/`.
 
-## License
-This project is open-source and available under the MIT License.
+## Contribution
+Feel free to fork the repository and submit pull requests for any improvements or features you would like to add.
